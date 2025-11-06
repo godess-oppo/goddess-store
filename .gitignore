@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.pnp.*
+.yarn/install-state.gz
+.pnpm-store/
+
+# Package manager locks (choose one)
+yarn.lock
+package-lock.json
+# pnpm-lock.yaml  # Uncomment if using pnpm
+
+# Build outputs
+/dist
+/build
+/.next
+/out
+.cache
+.tsbuildinfo
+
+# Environment
+.env
+.env*.local
+.env.production
+!.env.example
+
+# Logs
+yarn-error.log*
+npm-debug.log*
+pnpm-debug.log*
+*.log
+logs/
+
+# OS
+.DS_Store
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Runtime data
+uploads/
+medusa-db.sql
+coverage/
+.nyc_output
+
+# Medusa specific
+.medusa/
+
+# Keep these Yarn 3+ essentials
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases  
+!.yarn/sdks
+!.yarn/versions
+
+# pnpm specific
+node_modules/.pnpm/
+**/node_modules/.pnpm/**
+**/node_modules/.modules.yaml
+**/node_modules/.cache
+
+# Always include source
+!src/**
